@@ -38,6 +38,7 @@ dialog::backdrop{background:rgba(2,6,23,.8)}
     <a href="#home" class="font-extrabold text-xl text-white">KR<span class="text-sky-400">.DEV</span></a>
     <nav id="nav" aria-label="Main" class="hidden lg:flex absolute lg:static top-full inset-x-0 flex-col lg:flex-row gap-5 p-5 lg:p-0 bg-[#0B1120] text-sm">
       <a href="#home" class="hover:text-sky-400">Home</a>
+      <a href="#about" class="hover:text-sky-400">About</a>
       <a href="#experience" class="hover:text-sky-400">Experience</a>
       <a href="#projects" class="hover:text-sky-400">Projects</a>
       <a href="#figma" class="hover:text-sky-400">Figma Designs</a>
@@ -80,6 +81,18 @@ dialog::backdrop{background:rgba(2,6,23,.8)}
         <div class="h-16 rounded bg-sky-400/30"></div><div class="h-3 w-3/4 rounded bg-slate-400"></div><div class="h-6 w-1/2 rounded-full bg-sky-400"></div>
       </div>
     </div>
+  </div>
+</section>
+
+<section id="about" class="wrap grid md:grid-cols-2 gap-10 items-center">
+  <!-- IMAGE: repo mein index.html ke saath "about.jpg" rakhein (4:3, e.g. 1200x900), ya src mein apni image ka https URL likhein. Image na mile to placeholder dikhega. -->
+  <img src="about.jpg" alt="Khansa Rani's web design workspace" width="1200" height="900" loading="lazy"
+    class="w-full h-auto aspect-[4/3] object-cover rounded-2xl border border-slate-700"
+    onerror="this.onerror=null;this.src=this.dataset.fallback"
+    data-fallback="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect width='400' height='300' fill='%23111c33'/%3E%3Crect x='50' y='55' width='300' height='190' rx='12' fill='%231e293b'/%3E%3Crect x='75' y='85' width='140' height='16' rx='6' fill='%2338BDF8'/%3E%3Crect x='75' y='118' width='250' height='10' rx='5' fill='%23475569'/%3E%3Crect x='75' y='150' width='115' height='70' rx='8' fill='%23334155'/%3E%3Crect x='210' y='150' width='115' height='70' rx='8' fill='%23334155'/%3E%3C/svg%3E">
+  <div>
+    <h2>About Me</h2>
+    <p class="leading-relaxed">I’m Khansa Rani, and I start by understanding your Figma design or requirements. Then I build responsive WordPress and Elementor pages with reusable sections that are easier to update. I optimize for speed and SEO, test on mobile and desktop, and hand the website over once it’s ready.</p>
   </div>
 </section>
 
